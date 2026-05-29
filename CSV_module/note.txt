@@ -1,0 +1,1 @@
+the output gives an list of all the rows in the csv file

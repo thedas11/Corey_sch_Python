@@ -1,0 +1,4 @@
+try gets executed if there are no error
+if try block gets an error it gets into the except block and execute the block without stopping the program
+finally gets executed even if try and except runs, no matter which one gets executed.
+we can as Exception as e and print e to get the error
